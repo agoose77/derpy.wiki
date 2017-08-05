@@ -21,4 +21,4 @@ e.ensure_parsers_defined()
 
 The latter call to `ensure_parsers_defined()` is used to freeze the grammar, and ensure that all rules are valid (defined).
 
-The parser generator can be found in `grammars.ebnf.generate`, with the command line routine defined in `tools.generate_ebnf`, or available from the command line under the alias `ebnf_to_parser`
+The parser generator can be found in `grammars.ebnf.generate`, with the command line routine defined in `tools.generate_ebnf`, or available from the command line under the alias `ebnf_to_parser`. It first parses the EBNF syntax, and builds an AST. The AST is then visited and the corresponding Python source code generated
